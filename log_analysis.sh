@@ -30,7 +30,7 @@ query_cls() {
 
 # 共享脚本
 share_script() {
-    echo "共享地址: https://gitee.com/wangnianx/student-manager/raw/master/log_analysis.sh"
+    echo "共享地址: https://gitee.com/wangnianx/log/commits/master/log_20251024.gz"
 }
 
 # 命令分发
